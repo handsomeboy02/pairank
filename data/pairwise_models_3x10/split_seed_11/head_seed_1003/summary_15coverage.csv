@@ -1,0 +1,2 @@
+method,head_architecture,split_seed,head_seed,full_n,full_mae,full_rmse,full_pearson,full_spearman,retained15_n,retained15_mae,retained15_rmse,retained15_pearson,retained15_spearman,uncertainty_residue_pearson,uncertainty_residue_spearman,pairwise_accuracy,ause_mae,ause_rmse
+pairwise,dropout_mlp,11,1003,50728,0.7396316395397461,1.0561167848494961,0.7225321005641767,0.7292203961952178,7609,0.5342909518508924,0.772868804735084,0.8207254429368978,0.8329899849323941,0.19790532866606092,0.2041854661640348,0.6160897334805235,0.30199734475953055,0.4920107107448588

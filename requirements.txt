@@ -1,0 +1,9 @@
+# Tested with Python 3.12. For metric replay only, install NumPy and pandas.
+numpy==1.26.4
+pandas==2.3.3
+torch==2.5.1
+torch-geometric==2.6.1
+scipy==1.13.1
+scikit-learn==1.7.2
+joblib==1.5.3
+rdkit==2025.3.6

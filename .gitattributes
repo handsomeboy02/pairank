@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.csv -text
+*.npz binary
+*.pt binary
+*.pth binary
+*.joblib binary
+*.pkl binary
+*.zip binary

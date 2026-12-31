@@ -1,0 +1,25 @@
+# Downloaded datasets and release archives
+/data/datasets/
+/data/protein_embeddings/
+/data/md_datasets/
+/data/transforms/
+/data/additional_models/
+*.zip
+
+# Generated predictions, checkpoints and logs
+/results/
+*.log
+
+# Local environments and editor state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.mcp.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
