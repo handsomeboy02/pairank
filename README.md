@@ -46,7 +46,7 @@ python code/AnomalyDetection/predict_uq.py \
 
 ### 3. Train PAIRank
 
-Extract `trustaffinity_features.zip` from the release assets into the repository root. To train ten ranking heads on each of the three ChEMBL splits, run:
+Extract [trustaffinity_features.zip](https://github.com/handsomeboy02/pairank/releases/download/v1.0.0/trustaffinity_features.zip) into the repository root. To train ten ranking heads on each of the three ChEMBL splits, run:
 
 ```bash
 STAGE=heads EXISTING_MD_ROOT="$PWD/data/md_datasets" METHODS_STR=pairwise bash run_full_training.sh
@@ -54,11 +54,11 @@ STAGE=heads EXISTING_MD_ROOT="$PWD/data/md_datasets" METHODS_STR=pairwise bash r
 
 ## Data and Pretrained Models
 
-The repository includes three TrustAffinity checkpoints and 30 PAIRank heads. Larger files are packaged separately for GitHub Releases. See [checksums](data/SHA256SUMS) and [source acknowledgments](NOTICE.md).
+The repository includes three TrustAffinity checkpoints and 30 PAIRank heads. Download additional models, embeddings, features and transforms from [Release v1.0.0](https://github.com/handsomeboy02/pairank/releases/tag/v1.0.0). See [checksums](data/SHA256SUMS) and [source acknowledgments](NOTICE.md).
 
 ### ChEMBL
 
-We use the [scaffold splits](https://doi.org/10.5281/zenodo.17409086) released with [eMOSAIC](https://github.com/XieResearchGroup/eMOSAIC). To rebuild the features, extract `Scaffold Split.zip` into `data/datasets/scaffold/` and `protein_embeddings.zip` into the repository root, then run `METHODS_STR=pairwise bash run_full_training.sh`.
+We use the [scaffold splits](https://doi.org/10.5281/zenodo.17409086) released with [eMOSAIC](https://github.com/XieResearchGroup/eMOSAIC). To rebuild the features, extract `Scaffold Split.zip` into `data/datasets/scaffold/` and [protein_embeddings.zip](https://github.com/handsomeboy02/pairank/releases/download/v1.0.0/protein_embeddings.zip) into the repository root, then run `METHODS_STR=pairwise bash run_full_training.sh`.
 
 ### BindingDB
 
